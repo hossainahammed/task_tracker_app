@@ -10,6 +10,7 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       title: 'Expense Tracker App',
       home: Tasktracker(),
+      debugShowCheckedModeBanner: false,
     );
   }
 }
